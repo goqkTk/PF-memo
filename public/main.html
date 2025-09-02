@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메모</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div id="memoList"></div>
+    <button id="addButton">+</button>
+
+    <!-- 메모작성모달 -->
+    <div id="modal">
+    <div id="modalContent">
+        <h3>메모 추가</h3>
+        <input type="text" id="modalTitle" placeholder="제목">
+        <textarea id="modalContentText" placeholder="내용" rows="5"></textarea>
+        <div>
+        <button id="saveBtn">저장</button>
+        <button id="closeBtn">취소</button>
+        </div>
+    </div>
+    </div>
+</body>
+<script src="js/main.js"></script>
+</html>

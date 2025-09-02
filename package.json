@@ -1,0 +1,26 @@
+{
+  "name": "pf-memo",
+  "version": "1.0.0",
+  "description": "메모 사이트",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goqkTk/PF-memo.git"
+  },
+  "keywords": [
+    "memo"
+  ],
+  "author": "goqkTk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/goqkTk/PF-memo/issues"
+  },
+  "homepage": "https://github.com/goqkTk/PF-memo#readme",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
